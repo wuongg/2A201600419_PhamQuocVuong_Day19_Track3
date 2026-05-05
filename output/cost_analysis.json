@@ -1,0 +1,30 @@
+{
+  "corpus_size": {
+    "sentences": 58,
+    "characters": 2833,
+    "estimated_tokens": 708
+  },
+  "indexing": {
+    "triples_extracted": 85,
+    "time_ms": 9.84,
+    "estimated_tokens_if_llm": 8700
+  },
+  "graph_construction": {
+    "nodes": 77,
+    "edges": 85,
+    "time_ms": 0.0
+  },
+  "querying": {
+    "avg_context_tokens_flat_rag": 200,
+    "avg_context_tokens_graphrag": 350,
+    "graphrag_advantage": "Structured context, no hallucination on multi-hop"
+  },
+  "benchmark": {
+    "total_questions": 20,
+    "flat_rag_accuracy": "40.0%",
+    "graphrag_accuracy": "70.0%",
+    "improvement": "+30.0%",
+    "hallucination_cases_prevented": 7
+  },
+  "total_pipeline_time_ms": 1114.22
+}

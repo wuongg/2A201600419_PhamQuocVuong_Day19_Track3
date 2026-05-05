@@ -1,0 +1,591 @@
+{
+  "total_questions": 20,
+  "flat_rag_correct": 8,
+  "flat_rag_accuracy": 0.4,
+  "graph_rag_correct": 14,
+  "graph_rag_accuracy": 0.7,
+  "hallucination_cases": 7,
+  "hallucination_details": [
+    {
+      "question": "What AI model was developed by the company that Google acquired?",
+      "type": "multi-hop",
+      "expected": [
+        "AlphaGo"
+      ],
+      "flat_answer": "Google acquired DeepMind in 2014.",
+      "graph_answer": "📖 Câu hỏi: What AI model was developed by the company that Google acquired?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Các sản phẩm/công nghệ: the Transformer architecture in 2017, AlphaGo.",
+      "reasoning": "Google -> ACQUIRED -> DeepMind -> DEVELOPED -> AlphaGo"
+    },
+    {
+      "question": "What cloud platform is used by the company that invested in OpenAI?",
+      "type": "multi-hop",
+      "expected": [
+        "Azure"
+      ],
+      "flat_answer": "Microsoft invested $10 billion in OpenAI in 2023.",
+      "graph_answer": "📖 Câu hỏi: What cloud platform is used by the company that invested in OpenAI?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  Dựa trên đồ thị tri thức, đây là các thông tin liên quan:\n  • OpenAI --[Fou",
+      "reasoning": "OpenAI -> RECEIVED_INVESTMENT_FROM -> Microsoft -> DEVELOPED -> Azure"
+    },
+    {
+      "question": "Who is the CEO of the company that acquired GitHub?",
+      "type": "multi-hop",
+      "expected": [
+        "Satya Nadella"
+      ],
+      "flat_answer": "Sam Altman is the CEO of OpenAI.",
+      "graph_answer": "📖 Câu hỏi: Who is the CEO of the company that acquired GitHub?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Satya Nadella là CEO của Microsoft.",
+      "reasoning": "GitHub -> ACQUIRED_BY -> Microsoft -> CEO -> Satya Nadella"
+    },
+    {
+      "question": "Who is the CEO of the company that developed AWS?",
+      "type": "multi-hop",
+      "expected": [
+        "Andy Jassy"
+      ],
+      "flat_answer": "Sam Altman is the CEO of OpenAI.",
+      "graph_answer": "📖 Câu hỏi: Who is the CEO of the company that developed AWS?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Andy Jassy là CEO của Amazon.",
+      "reasoning": "AWS -> DEVELOPED_BY -> Amazon -> CEO -> Andy Jassy"
+    },
+    {
+      "question": "What company did the CEO of Microsoft invest in?",
+      "type": "multi-hop",
+      "expected": [
+        "OpenAI"
+      ],
+      "flat_answer": "Satya Nadella is the CEO of Microsoft.",
+      "graph_answer": "📖 Câu hỏi: What company did the CEO of Microsoft invest in?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Satya Nadella là CEO của Microsoft.\n  → Sam Altman là CEO của OpenAI.",
+      "reasoning": "Satya Nadella -> CEO_OF -> Microsoft -> INVESTED_IN -> OpenAI"
+    },
+    {
+      "question": "What architecture did the company that acquired DeepMind develop?",
+      "type": "multi-hop",
+      "expected": [
+        "Transformer"
+      ],
+      "flat_answer": "Google acquired DeepMind in 2014.",
+      "graph_answer": "📖 Câu hỏi: What architecture did the company that acquired DeepMind develop?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Các sản phẩm/công nghệ: AlphaGo, the Transformer architecture in 2017.",
+      "reasoning": "DeepMind -> ACQUIRED_BY -> Google -> DEVELOPED -> Transformer"
+    },
+    {
+      "question": "Who founded the company that developed the Autopilot system?",
+      "type": "multi-hop",
+      "expected": [
+        "Elon Musk",
+        "Martin Eberhard"
+      ],
+      "flat_answer": "Tesla developed Autopilot, an advanced driver-assistance system.",
+      "graph_answer": "📖 Câu hỏi: Who founded the company that developed the Autopilot system?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Tesla được thành lập bởi Martin Eberhard.\n  → Tesla được thành lập bởi Marc Tarp",
+      "reasoning": "Autopilot -> DEVELOPED_BY -> Tesla -> FOUNDED_BY -> Elon Musk/Martin Eberhard"
+    }
+  ],
+  "results": [
+    {
+      "id": 1,
+      "question": "Who founded OpenAI?",
+      "type": "single-hop",
+      "difficulty": "easy",
+      "expected": [
+        "Sam Altman",
+        "Elon Musk"
+      ],
+      "flat_rag": {
+        "answer": "OpenAI was founded by Sam Altman and Elon Musk in 2015.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: Who founded OpenAI?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → OpenAI được thành lập bởi Sam Altman.\n  → OpenAI được thành lập bởi Elon Musk.\n  → Microsoft được thành lập bởi Bill Gates.\n  → Microsoft được thành lập bởi Paul Allen.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0,
+        "entity": "OpenAI",
+        "hop1": 12,
+        "hop2": 13
+      },
+      "hallucination": false
+    },
+    {
+      "id": 2,
+      "question": "Who is the CEO of Google?",
+      "type": "single-hop",
+      "difficulty": "easy",
+      "expected": [
+        "Sundar Pichai"
+      ],
+      "flat_rag": {
+        "answer": "Sundar Pichai is the CEO of Google.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: Who is the CEO of Google?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Sundar Pichai là CEO của Google.\n  → Sundar Pichai là CEO của Alphabet.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0,
+        "entity": "Google",
+        "hop1": 11,
+        "hop2": 3
+      },
+      "hallucination": false
+    },
+    {
+      "id": 3,
+      "question": "Where is Microsoft headquartered?",
+      "type": "single-hop",
+      "difficulty": "easy",
+      "expected": [
+        "Redmond"
+      ],
+      "flat_rag": {
+        "answer": "Microsoft is headquartered in Redmond, Washington.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: Where is Microsoft headquartered?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Microsoft có trụ sở tại Redmond, Washington.\n  → OpenAI có trụ sở tại San Francisco.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0,
+        "entity": "Microsoft",
+        "hop1": 15,
+        "hop2": 7
+      },
+      "hallucination": false
+    },
+    {
+      "id": 4,
+      "question": "What did Meta acquire?",
+      "type": "single-hop",
+      "difficulty": "easy",
+      "expected": [
+        "Instagram",
+        "WhatsApp"
+      ],
+      "flat_rag": {
+        "answer": "Meta acquired WhatsApp in 2014.",
+        "correct": true,
+        "score": 0.5,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: What did Meta acquire?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Meta đã mua lại Instagram.\n  → Meta đã mua lại WhatsApp.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0,
+        "entity": "Meta",
+        "hop1": 11,
+        "hop2": 1
+      },
+      "hallucination": false
+    },
+    {
+      "id": 5,
+      "question": "Who is the CEO of Apple?",
+      "type": "single-hop",
+      "difficulty": "easy",
+      "expected": [
+        "Tim Cook"
+      ],
+      "flat_rag": {
+        "answer": "Tim Cook is the CEO of Apple.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: Who is the CEO of Apple?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Tim Cook là CEO của Apple.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0,
+        "entity": "Apple",
+        "hop1": 9,
+        "hop2": 0
+      },
+      "hallucination": false
+    },
+    {
+      "id": 6,
+      "question": "What company did the founder of OpenAI also found?",
+      "type": "multi-hop",
+      "difficulty": "medium",
+      "expected": [
+        "SpaceX",
+        "Tesla"
+      ],
+      "flat_rag": {
+        "answer": "Sam Altman is the CEO of OpenAI.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: What company did the founder of OpenAI also found?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → OpenAI được thành lập bởi Sam Altman.\n  → OpenAI được thành lập bởi Elon Musk.\n  → Microsoft được thành lập bởi Bill Gates.\n  → Microsoft được thành lập bởi Paul Allen.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 1.01,
+        "entity": "OpenAI",
+        "hop1": 12,
+        "hop2": 13
+      },
+      "hallucination": false
+    },
+    {
+      "id": 7,
+      "question": "What AI model was developed by the company that Google acquired?",
+      "type": "multi-hop",
+      "difficulty": "medium",
+      "expected": [
+        "AlphaGo"
+      ],
+      "flat_rag": {
+        "answer": "Google acquired DeepMind in 2014.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: What AI model was developed by the company that Google acquired?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Các sản phẩm/công nghệ: the Transformer architecture in 2017, AlphaGo.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0,
+        "entity": "Google",
+        "hop1": 11,
+        "hop2": 3
+      },
+      "hallucination": true
+    },
+    {
+      "id": 8,
+      "question": "What cloud platform is used by the company that invested in OpenAI?",
+      "type": "multi-hop",
+      "difficulty": "medium",
+      "expected": [
+        "Azure"
+      ],
+      "flat_rag": {
+        "answer": "Microsoft invested $10 billion in OpenAI in 2023.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: What cloud platform is used by the company that invested in OpenAI?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  Dựa trên đồ thị tri thức, đây là các thông tin liên quan:\n  • OpenAI --[Founded By]--> Sam Altman\n  • OpenAI --[Founded By]--> Elon Musk\n  • OpenAI --[Founded In]--> 2015\n  • ",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 1.05,
+        "entity": "OpenAI",
+        "hop1": 12,
+        "hop2": 13
+      },
+      "hallucination": true
+    },
+    {
+      "id": 9,
+      "question": "Who is the CEO of the company that acquired GitHub?",
+      "type": "multi-hop",
+      "difficulty": "medium",
+      "expected": [
+        "Satya Nadella"
+      ],
+      "flat_rag": {
+        "answer": "Sam Altman is the CEO of OpenAI.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: Who is the CEO of the company that acquired GitHub?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Satya Nadella là CEO của Microsoft.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0,
+        "entity": "GitHub",
+        "hop1": 1,
+        "hop2": 13
+      },
+      "hallucination": true
+    },
+    {
+      "id": 10,
+      "question": "What products does the company founded by Mark Zuckerberg own?",
+      "type": "multi-hop",
+      "difficulty": "medium",
+      "expected": [
+        "Facebook",
+        "Instagram",
+        "WhatsApp"
+      ],
+      "flat_rag": {
+        "answer": "Meta was founded by Mark Zuckerberg in 2004.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: What products does the company founded by Mark Zuckerberg own?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Meta được thành lập bởi Mark Zuckerberg.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.0,
+        "entity": "Mark Zuckerberg",
+        "hop1": 2,
+        "hop2": 8
+      },
+      "hallucination": false
+    },
+    {
+      "id": 11,
+      "question": "What search engine uses the language model developed by OpenAI?",
+      "type": "multi-hop",
+      "difficulty": "hard",
+      "expected": [
+        "Bing"
+      ],
+      "flat_rag": {
+        "answer": "OpenAI developed GPT-4, which is a large language model.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.33
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: What search engine uses the language model developed by OpenAI?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Các sản phẩm/công nghệ: GPT-4, Azure.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.0,
+        "entity": "OpenAI",
+        "hop1": 12,
+        "hop2": 13
+      },
+      "hallucination": false
+    },
+    {
+      "id": 12,
+      "question": "Who founded the company that developed AlphaGo?",
+      "type": "multi-hop",
+      "difficulty": "hard",
+      "expected": [
+        "Larry Page",
+        "Sergey Brin"
+      ],
+      "flat_rag": {
+        "answer": "DeepMind developed AlphaGo, which defeated the world champion Go player.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: Who founded the company that developed AlphaGo?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Không tìm thấy thông tin người sáng lập.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.0,
+        "entity": "AlphaGo",
+        "hop1": 1,
+        "hop2": 2
+      },
+      "hallucination": false
+    },
+    {
+      "id": 13,
+      "question": "What company did Elon Musk co-found besides Tesla?",
+      "type": "multi-hop",
+      "difficulty": "medium",
+      "expected": [
+        "OpenAI",
+        "SpaceX"
+      ],
+      "flat_rag": {
+        "answer": "Elon Musk co-founded OpenAI but later departed from its board.",
+        "correct": true,
+        "score": 0.5,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: What company did Elon Musk co-found besides Tesla?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → OpenAI được thành lập bởi Elon Musk.\n  → OpenAI được thành lập bởi Sam Altman.\n  → Tesla được thành lập bởi Martin Eberhard.\n  → Tesla được thành lập bởi Marc Tarpenning.",
+        "correct": true,
+        "score": 0.5,
+        "time_ms": 0.0,
+        "entity": "Elon Musk",
+        "hop1": 5,
+        "hop2": 14
+      },
+      "hallucination": false
+    },
+    {
+      "id": 14,
+      "question": "Where is the company that developed the iPhone headquartered?",
+      "type": "multi-hop",
+      "difficulty": "medium",
+      "expected": [
+        "Cupertino"
+      ],
+      "flat_rag": {
+        "answer": "Apple developed the iPhone in 2007.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "❌ Thực thể 'iPhone' không có trong đồ thị.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.0,
+        "entity": "iPhone",
+        "hop1": 0,
+        "hop2": 0
+      },
+      "hallucination": false
+    },
+    {
+      "id": 15,
+      "question": "What GPU platform did the company founded by Jensen Huang develop?",
+      "type": "multi-hop",
+      "difficulty": "medium",
+      "expected": [
+        "CUDA"
+      ],
+      "flat_rag": {
+        "answer": "NVIDIA developed the CUDA platform for GPU computing.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: What GPU platform did the company founded by Jensen Huang develop?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → NVIDIA được thành lập bởi Jensen Huang, Chris Malachowsky.\n  → NVIDIA được thành lập bởi Curtis Priem.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.58,
+        "entity": "Jensen Huang",
+        "hop1": 1,
+        "hop2": 6
+      },
+      "hallucination": false
+    },
+    {
+      "id": 16,
+      "question": "Who is the CEO of the company that developed AWS?",
+      "type": "multi-hop",
+      "difficulty": "medium",
+      "expected": [
+        "Andy Jassy"
+      ],
+      "flat_rag": {
+        "answer": "Sam Altman is the CEO of OpenAI.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: Who is the CEO of the company that developed AWS?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Andy Jassy là CEO của Amazon.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0,
+        "entity": "AWS",
+        "hop1": 1,
+        "hop2": 8
+      },
+      "hallucination": true
+    },
+    {
+      "id": 17,
+      "question": "What open-source LLM did the company that owns Instagram develop?",
+      "type": "multi-hop",
+      "difficulty": "hard",
+      "expected": [
+        "LLaMA"
+      ],
+      "flat_rag": {
+        "answer": "Meta developed LLaMA, an open-source large language model.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: What open-source LLM did the company that owns Instagram develop?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Các sản phẩm/công nghệ: LLaMA.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0,
+        "entity": "Instagram",
+        "hop1": 2,
+        "hop2": 9
+      },
+      "hallucination": false
+    },
+    {
+      "id": 18,
+      "question": "What company did the CEO of Microsoft invest in?",
+      "type": "multi-hop",
+      "difficulty": "hard",
+      "expected": [
+        "OpenAI"
+      ],
+      "flat_rag": {
+        "answer": "Satya Nadella is the CEO of Microsoft.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.55
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: What company did the CEO of Microsoft invest in?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Satya Nadella là CEO của Microsoft.\n  → Sam Altman là CEO của OpenAI.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0,
+        "entity": "Microsoft",
+        "hop1": 15,
+        "hop2": 7
+      },
+      "hallucination": true
+    },
+    {
+      "id": 19,
+      "question": "What architecture did the company that acquired DeepMind develop?",
+      "type": "multi-hop",
+      "difficulty": "hard",
+      "expected": [
+        "Transformer"
+      ],
+      "flat_rag": {
+        "answer": "Google acquired DeepMind in 2014.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.53
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: What architecture did the company that acquired DeepMind develop?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Các sản phẩm/công nghệ: AlphaGo, the Transformer architecture in 2017.",
+        "correct": true,
+        "score": 1.0,
+        "time_ms": 0.0,
+        "entity": "DeepMind",
+        "hop1": 4,
+        "hop2": 8
+      },
+      "hallucination": true
+    },
+    {
+      "id": 20,
+      "question": "Who founded the company that developed the Autopilot system?",
+      "type": "multi-hop",
+      "difficulty": "medium",
+      "expected": [
+        "Elon Musk",
+        "Martin Eberhard"
+      ],
+      "flat_rag": {
+        "answer": "Tesla developed Autopilot, an advanced driver-assistance system.",
+        "correct": false,
+        "score": 0.0,
+        "time_ms": 0.56
+      },
+      "graph_rag": {
+        "answer": "📖 Câu hỏi: Who founded the company that developed the Autopilot system?\n\n💡 Câu trả lời (dựa trên Knowledge Graph):\n\n  → Tesla được thành lập bởi Martin Eberhard.\n  → Tesla được thành lập bởi Marc Tarpenning.",
+        "correct": true,
+        "score": 0.5,
+        "time_ms": 0.0,
+        "entity": "Autopilot",
+        "hop1": 1,
+        "hop2": 5
+      },
+      "hallucination": true
+    }
+  ]
+}

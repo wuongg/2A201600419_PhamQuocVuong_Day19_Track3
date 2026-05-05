@@ -1,0 +1,29 @@
+====================================================================================================
+                             BẢNG SO SÁNH KẾT QUẢ: FLAT RAG vs GRAPHRAG                             
+====================================================================================================
+ID   Câu hỏi                                       Type         Diff     FlatRAG    GraphRAG   Halluc? 
+----------------------------------------------------------------------------------------------------
+1    Who founded OpenAI?                           single-hop   easy     ✓          ✓          no      
+2    Who is the CEO of Google?                     single-hop   easy     ✓          ✓          no      
+3    Where is Microsoft headquartered?             single-hop   easy     ✓          ✓          no      
+4    What did Meta acquire?                        single-hop   easy     ✓          ✓          no      
+5    Who is the CEO of Apple?                      single-hop   easy     ✓          ✓          no      
+6    What company did the founder of OpenAI also.. multi-hop    medium   ✗          ✗          no      
+7    What AI model was developed by the company .. multi-hop    medium   ✗          ✓          🔥 YES   
+8    What cloud platform is used by the company .. multi-hop    medium   ✗          ✓          🔥 YES   
+9    Who is the CEO of the company that acquired.. multi-hop    medium   ✗          ✓          🔥 YES   
+10   What products does the company founded by M.. multi-hop    medium   ✗          ✗          no      
+11   What search engine uses the language model .. multi-hop    hard     ✗          ✗          no      
+12   Who founded the company that developed Alph.. multi-hop    hard     ✗          ✗          no      
+13   What company did Elon Musk co-found besides.. multi-hop    medium   ✓          ✓          no      
+14   Where is the company that developed the iPh.. multi-hop    medium   ✗          ✗          no      
+15   What GPU platform did the company founded b.. multi-hop    medium   ✓          ✗          no      
+16   Who is the CEO of the company that develope.. multi-hop    medium   ✗          ✓          🔥 YES   
+17   What open-source LLM did the company that o.. multi-hop    hard     ✓          ✓          no      
+18   What company did the CEO of Microsoft inves.. multi-hop    hard     ✗          ✓          🔥 YES   
+19   What architecture did the company that acqu.. multi-hop    hard     ✗          ✓          🔥 YES   
+20   Who founded the company that developed the .. multi-hop    medium   ✗          ✓          🔥 YES   
+----------------------------------------------------------------------------------------------------
+TOTAL                                                                     8/20       14/20      
+ACC                                                                      40.0%        70.0%
+====================================================================================================

@@ -1,0 +1,739 @@
+{
+  "nodes": [
+    {
+      "id": "OpenAI",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "Sam Altman",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "Elon Musk",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "2015",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "GPT-4",
+      "entity_type": "PRODUCT"
+    },
+    {
+      "id": "San Francisco",
+      "entity_type": "LOCATION"
+    },
+    {
+      "id": "Microsoft",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "2023",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Google",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "Larry Page",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "Sergey Brin",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "1998",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Mountain View, California",
+      "entity_type": "LOCATION"
+    },
+    {
+      "id": "DeepMind",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "2014",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "AlphaGo",
+      "entity_type": "PRODUCT"
+    },
+    {
+      "id": "Sundar Pichai",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "the Transformer architecture in 2017",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Gemini",
+      "entity_type": "PRODUCT"
+    },
+    {
+      "id": "Bill Gates",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "Paul Allen",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "1975",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Redmond, Washington",
+      "entity_type": "LOCATION"
+    },
+    {
+      "id": "Satya Nadella",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "Azure",
+      "entity_type": "PRODUCT"
+    },
+    {
+      "id": "GitHub",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "2018",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Meta",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "Mark Zuckerberg",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "2004",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Menlo Park, California",
+      "entity_type": "LOCATION"
+    },
+    {
+      "id": "LLaMA",
+      "entity_type": "PRODUCT"
+    },
+    {
+      "id": "Facebook",
+      "entity_type": "PRODUCT"
+    },
+    {
+      "id": "Instagram",
+      "entity_type": "PRODUCT"
+    },
+    {
+      "id": "2012",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "WhatsApp",
+      "entity_type": "PRODUCT"
+    },
+    {
+      "id": "Apple",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "Steve Jobs, Steve Wozniak",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Ronald Wayne",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "1976",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Cupertino, California",
+      "entity_type": "LOCATION"
+    },
+    {
+      "id": "Tim Cook",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "the iPhone in 2007",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "the M1 chip",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Siri",
+      "entity_type": "PRODUCT"
+    },
+    {
+      "id": "2010",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Amazon",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "Jeff Bezos",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "1994",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Seattle, Washington",
+      "entity_type": "LOCATION"
+    },
+    {
+      "id": "Andy Jassy",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "AWS",
+      "entity_type": "PRODUCT"
+    },
+    {
+      "id": "Whole Foods",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "2017",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Alexa",
+      "entity_type": "PRODUCT"
+    },
+    {
+      "id": "NVIDIA",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "Jensen Huang, Chris Malachowsky",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Curtis Priem",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "1993",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Jensen Huang",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "the CUDA platform for GPU computing",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Mellanox Technologies",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "2020",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Tesla",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "Martin Eberhard",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "Marc Tarpenning",
+      "entity_type": "PERSON"
+    },
+    {
+      "id": "2003",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Austin, Texas",
+      "entity_type": "LOCATION"
+    },
+    {
+      "id": "Autopilot",
+      "entity_type": "PRODUCT"
+    },
+    {
+      "id": "SpaceX",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "2002",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Y Combinator",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "Alphabet",
+      "entity_type": "COMPANY"
+    },
+    {
+      "id": "2021",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "2000",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "Azure AI services",
+      "entity_type": "DEFAULT"
+    },
+    {
+      "id": "AI research",
+      "entity_type": "DEFAULT"
+    }
+  ],
+  "edges": [
+    {
+      "source": "OpenAI",
+      "target": "Sam Altman",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "OpenAI",
+      "target": "Elon Musk",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "OpenAI",
+      "target": "2015",
+      "relation": "FOUNDED_IN"
+    },
+    {
+      "source": "OpenAI",
+      "target": "GPT-4",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "OpenAI",
+      "target": "San Francisco",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "OpenAI",
+      "target": "Microsoft",
+      "relation": "RECEIVED_INVESTMENT_FROM"
+    },
+    {
+      "source": "OpenAI",
+      "target": "2023",
+      "relation": "RECEIVED_INVESTMENT_FROM_YEAR"
+    },
+    {
+      "source": "OpenAI",
+      "target": "Azure AI services",
+      "relation": "COLLABORATES_ON"
+    },
+    {
+      "source": "Sam Altman",
+      "target": "OpenAI",
+      "relation": "IS_CEO_OF"
+    },
+    {
+      "source": "Sam Altman",
+      "target": "Y Combinator",
+      "relation": "WORKED_AT"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "Tesla",
+      "relation": "JOINED"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "OpenAI",
+      "relation": "CO_FOUNDED"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "SpaceX",
+      "relation": "FOUNDED"
+    },
+    {
+      "source": "Elon Musk",
+      "target": "2002",
+      "relation": "FOUNDED_YEAR"
+    },
+    {
+      "source": "GPT-4",
+      "target": "Microsoft",
+      "relation": "USED_BY"
+    },
+    {
+      "source": "Microsoft",
+      "target": "Bill Gates",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Microsoft",
+      "target": "Paul Allen",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Microsoft",
+      "target": "1975",
+      "relation": "FOUNDED_IN"
+    },
+    {
+      "source": "Microsoft",
+      "target": "Redmond, Washington",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Microsoft",
+      "target": "OpenAI",
+      "relation": "INVESTED_IN"
+    },
+    {
+      "source": "Microsoft",
+      "target": "OpenAI",
+      "relation": "COLLABORATES_WITH"
+    },
+    {
+      "source": "Microsoft",
+      "target": "2023",
+      "relation": "INVESTED_IN_YEAR"
+    },
+    {
+      "source": "Microsoft",
+      "target": "Azure",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Microsoft",
+      "target": "GitHub",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Microsoft",
+      "target": "2018",
+      "relation": "ACQUIRED_YEAR"
+    },
+    {
+      "source": "Microsoft",
+      "target": "Azure AI services",
+      "relation": "COLLABORATES_ON"
+    },
+    {
+      "source": "Google",
+      "target": "Larry Page",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Google",
+      "target": "Sergey Brin",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Google",
+      "target": "1998",
+      "relation": "FOUNDED_IN"
+    },
+    {
+      "source": "Google",
+      "target": "Mountain View, California",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Google",
+      "target": "DeepMind",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Google",
+      "target": "DeepMind",
+      "relation": "COLLABORATES_WITH"
+    },
+    {
+      "source": "Google",
+      "target": "2014",
+      "relation": "ACQUIRED_YEAR"
+    },
+    {
+      "source": "Google",
+      "target": "the Transformer architecture in 2017",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Google",
+      "target": "Gemini",
+      "relation": "RELEASED"
+    },
+    {
+      "source": "Google",
+      "target": "AI research",
+      "relation": "COLLABORATES_ON"
+    },
+    {
+      "source": "DeepMind",
+      "target": "AlphaGo",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "DeepMind",
+      "target": "AI research",
+      "relation": "COLLABORATES_ON"
+    },
+    {
+      "source": "Sundar Pichai",
+      "target": "Google",
+      "relation": "IS_CEO_OF"
+    },
+    {
+      "source": "Sundar Pichai",
+      "target": "Alphabet",
+      "relation": "IS_CEO_OF"
+    },
+    {
+      "source": "Bill Gates",
+      "target": "Microsoft",
+      "relation": "STEPPED_DOWN_FROM"
+    },
+    {
+      "source": "Bill Gates",
+      "target": "2000",
+      "relation": "STEPPED_DOWN_FROM_YEAR"
+    },
+    {
+      "source": "Satya Nadella",
+      "target": "Microsoft",
+      "relation": "IS_CEO_OF"
+    },
+    {
+      "source": "Meta",
+      "target": "Mark Zuckerberg",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Meta",
+      "target": "2004",
+      "relation": "FOUNDED_BY_YEAR"
+    },
+    {
+      "source": "Meta",
+      "target": "Menlo Park, California",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Meta",
+      "target": "LLaMA",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Meta",
+      "target": "Facebook",
+      "relation": "OWNS"
+    },
+    {
+      "source": "Meta",
+      "target": "Instagram",
+      "relation": "OWNS"
+    },
+    {
+      "source": "Meta",
+      "target": "Instagram",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Meta",
+      "target": "2012",
+      "relation": "ACQUIRED_YEAR"
+    },
+    {
+      "source": "Meta",
+      "target": "WhatsApp",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Meta",
+      "target": "2014",
+      "relation": "ACQUIRED_YEAR"
+    },
+    {
+      "source": "Mark Zuckerberg",
+      "target": "Meta",
+      "relation": "IS_CEO_OF"
+    },
+    {
+      "source": "Apple",
+      "target": "Steve Jobs, Steve Wozniak",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Apple",
+      "target": "Ronald Wayne",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Apple",
+      "target": "1976",
+      "relation": "FOUNDED_IN"
+    },
+    {
+      "source": "Apple",
+      "target": "Cupertino, California",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Apple",
+      "target": "the iPhone in 2007",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Apple",
+      "target": "the M1 chip",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Apple",
+      "target": "Siri",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Apple",
+      "target": "2010",
+      "relation": "ACQUIRED_YEAR"
+    },
+    {
+      "source": "Tim Cook",
+      "target": "Apple",
+      "relation": "IS_CEO_OF"
+    },
+    {
+      "source": "Amazon",
+      "target": "Jeff Bezos",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Amazon",
+      "target": "1994",
+      "relation": "FOUNDED_BY_YEAR"
+    },
+    {
+      "source": "Amazon",
+      "target": "Seattle, Washington",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Amazon",
+      "target": "AWS",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Amazon",
+      "target": "Whole Foods",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "Amazon",
+      "target": "2017",
+      "relation": "ACQUIRED_YEAR"
+    },
+    {
+      "source": "Amazon",
+      "target": "Alexa",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "Jeff Bezos",
+      "target": "Amazon",
+      "relation": "STEPPED_DOWN_FROM"
+    },
+    {
+      "source": "Jeff Bezos",
+      "target": "2021",
+      "relation": "STEPPED_DOWN_FROM_YEAR"
+    },
+    {
+      "source": "Andy Jassy",
+      "target": "Amazon",
+      "relation": "IS_CEO_OF"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "Jensen Huang, Chris Malachowsky",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "Curtis Priem",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "1993",
+      "relation": "FOUNDED_IN"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "the CUDA platform for GPU computing",
+      "relation": "DEVELOPED"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "Mellanox Technologies",
+      "relation": "ACQUIRED"
+    },
+    {
+      "source": "NVIDIA",
+      "target": "2020",
+      "relation": "ACQUIRED_YEAR"
+    },
+    {
+      "source": "Jensen Huang",
+      "target": "NVIDIA",
+      "relation": "IS_CEO_OF"
+    },
+    {
+      "source": "Tesla",
+      "target": "Martin Eberhard",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Tesla",
+      "target": "Marc Tarpenning",
+      "relation": "FOUNDED_BY"
+    },
+    {
+      "source": "Tesla",
+      "target": "2003",
+      "relation": "FOUNDED_IN"
+    },
+    {
+      "source": "Tesla",
+      "target": "Austin, Texas",
+      "relation": "HEADQUARTERED_IN"
+    },
+    {
+      "source": "Tesla",
+      "target": "Autopilot",
+      "relation": "DEVELOPED"
+    }
+  ]
+}
